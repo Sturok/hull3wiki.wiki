@@ -10,7 +10,6 @@ Part 6. [Hull Simplification](./Hull-Simplification)\
 Part 7. [Multi-threading](./Multithreading)
 
 ## Miscellaneous
-[Our Attempt Polygon Union Algorithm]() Describes algorithm, functions, features, bugs - this never made it into the project
 [Console App Documentation](./Console-Application)
 
 
