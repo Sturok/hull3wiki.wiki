@@ -4,7 +4,7 @@
 Starting with a collection of 2D shapes/polygons in a single plane, the union of all polygons is found. This union will then be a series of edges that defines the outside shape and any inner holes. This process has found the outer 2D hull and inner holes present.
 
 ## Polygon Union
-The union of 2 polygons is the polygon that results from merging 2 polygons together, ignoring any internal edges or vertices.\
+The union of 2 polygons is the polygon that results from merging 2 polygons together, ignoring any internal edges or vertices.
 
 <img src="https://drive.google.com/uc?id=1C0PY_DyDX04_eY10BqaSqNzluvVILy7r" alt="Example polygon union" width="400"/>
 
