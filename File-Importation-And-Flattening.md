@@ -26,7 +26,8 @@ ClipperLib::Paths flattenMesh(aiMesh* mesh, Axis projectionAxis);
 HULL-3 uses the Clipper Library described in Part 4 of this documentation to generate a hull. This library has a data structure which is a list of 2D polygons/shapes (the library calls this a Path) called Paths.\
 The FlattenMesh function outputs a list of polygon shapes in the data type that the Clipper Library will need to generate the hull.
 \
-Within eah mesh object, each shape is represented by a face on the 3D object. Each face is described by the vertices that make the shape. 3D geometry is made up of connected faces, a face can share vertices with another face.\
+Within each mesh object, each shape is represented by a face on the 3D object. Each face is described by the vertices that make the shape. 3D geometry is made up of connected faces, a face can share vertices with another face.\
+After flattening shapes are prepared to be handed to the Clipper Library. Shapes are ordered in the list by their lowest x,y coordinate. Shapes all have their vertices listed in an ANTICLOCKWISE order.\
 ```cpp
 ClipperLib::Paths flattenMesh(aiMesh* mesh, Axis projectionAxis) {
 
